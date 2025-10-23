@@ -1,0 +1,5 @@
+# Icons
+
+This directory can contain custom icons if needed.
+
+The app uses Lucide Icons package for most icons.

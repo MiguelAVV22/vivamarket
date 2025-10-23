@@ -1,0 +1,26 @@
+# Placeholder Images
+
+This directory should contain the following product images:
+
+## Lácteos
+- leche.jpg - Leche Entera PIL 1L
+- queso.jpg - Queso Mozzarella 500g  
+- yogurt.jpg - Yogurt Natural 1L
+
+## Frutas y Verduras
+- bananas.jpg - Bananas Frescas 1kg
+- tomates.jpg - Tomates Rojos 500g
+- lechuga.jpg - Lechuga Criolla
+
+## Carnes
+- carne.jpg - Carne de Res 500g
+- pollo.jpg - Pechuga de Pollo 1kg
+- cerdo.jpg - Chuleta de Cerdo 750g
+
+## Logo
+- C:\Users\USUARIO\Downloads\vivamarketpreview - Viva Market logo
+
+## Map
+- map_placeholder.jpg - Map placeholder for address selection
+
+For now, the app will show placeholder icons when images are not found.
